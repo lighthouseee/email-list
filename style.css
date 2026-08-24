@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 25px;
+}
+
+h1 {
+    color: teal;
+    font-size: 28px;
+}
+
+p {
+    font-size: 16px;
+}
+
+label {
+    display: inline-block;
+    width: 90px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 180px;
+    height: 18px;
+}
+
+button {
+    margin-left: 90px;
+    margin-top: 5px;
+}
